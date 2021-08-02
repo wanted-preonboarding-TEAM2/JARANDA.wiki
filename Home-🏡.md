@@ -1,1 +1,1 @@
-Welcome to the JARANDA Team2 wiki!
+JARANDA Team2의 위키입니다 :)
